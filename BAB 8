@@ -126,3 +126,71 @@ w_f = -2*v;
 quiver(Po(1), Po(2), w_f(1), w_f(2), 0)
 title('f. Vektor -2v')
 grid on
+
+>> % Soal 8.10
+Po = [ 0  0 ];  
+u  = [ 2  4 ]; 
+v  = [ 6  3 ];  
+
+% 8.10 (a) Panjang dan Vektor u
+subplot(5,1,1)
+panjang_a = norm(u)
+quiver(Po(1), Po(2), u(1), u(2), 0)
+title('a. Vektor u')
+grid on
+
+% 8.10 (b) Panjang dan Vektor v
+subplot(5,1,2)
+panjang_b = norm(v)
+quiver(Po(1), Po(2), v(1), v(2), 0)
+title('b. Vektor v')
+grid on
+
+% 8.10 (c) Panjang dan Vektor u + v
+subplot(5,1,3)
+w_c = u + v;
+panjang_c = norm(w_c)
+quiver(Po(1), Po(2), w_c(1), w_c(2), 0)
+title('c. Vektor u + v')
+grid on
+
+% 8.10 (d) Panjang dan Vektor 2u
+subplot(5,1,4)
+w_d = 2*u;
+panjang_d = norm(w_d)
+quiver(Po(1), Po(2), w_d(1), w_d(2), 0)
+title('d. Vektor 2u')
+grid on
+
+% 8.10 (e) Panjang dan Vektor -3u
+subplot(5,1,5)
+w_e = -3*u;
+panjang_e = norm(w_e)
+quiver(Po(1), Po(2), w_e(1), w_e(2), 0)
+title('e. Vektor -3u')
+grid on
+
+
+panjang_a =
+
+    4.4721
+
+
+panjang_b =
+
+    6.7082
+
+
+panjang_c =
+
+   10.6301
+
+
+panjang_d =
+
+    8.9443
+
+
+panjang_e =
+
+   13.4164
