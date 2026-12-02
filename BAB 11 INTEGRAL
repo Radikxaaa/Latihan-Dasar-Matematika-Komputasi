@@ -1,0 +1,208 @@
+>> % BAB 11 INTEGRAL
+>> % SOAL 11.1
+syms x;
+f   = -20*x/(1 + x^2)^2
+disp('Hasil Integral')
+f = int(f)
+
+ 
+f =
+ 
+-(20*x)/(x^2 + 1)^2
+ 
+Hasil Integral
+ 
+f =
+ 
+10/(x^2 + 1)
+
+>> % SOAL 11.2
+syms x z;
+f  = 5*x/(1 + z^2)
+disp('Hasil Integral')
+f = int(f,z)
+ 
+f =
+ 
+(5*x)/(z^2 + 1)
+ 
+Hasil Integral
+ 
+f =
+ 
+5*x*atan(z)
+
+>> % SOAL 11.3
+syms x;
+f  = 2*x*log(1 + x)
+disp('Hasil Integral')
+f_a = int(f)
+f_b = int(f,0,1)
+
+ 
+f =
+ 
+2*x*log(x + 1)
+ 
+Hasil Integral
+ 
+f_a =
+ 
+x - x^2/2 + log(x + 1)*(x^2 - 1)
+ 
+ 
+f_b =
+ 
+1/2
+
+>> % SOAL 11.4
+syms x t;
+f  = 2*x
+disp('Hasil Integral')
+f_a = int(f)
+f_b = int(f,cos(t),1)
+ 
+f =
+ 
+2*x
+ 
+Hasil Integral
+ 
+f_a =
+ 
+x^2
+ 
+ 
+f_b =
+ 
+sin(t)^2
+
+>> % SOAL 11.5
+syms a b c d  x s
+f = [ a*x, b*x^2; c*x^3 s]
+disp('Hasil Integral')
+f = int(f)
+ 
+f =
+ 
+[  a*x, b*x^2]
+[c*x^3,     s]
+ 
+Hasil Integral
+ 
+f =
+ 
+[(a*x^2)/2, (b*x^3)/3]
+[(c*x^4)/4,       s*x]
+
+>> % SOAL 11.6
+f = inline('x.*exp(-x.^3 + 5)')
+disp('Hasil Integral')
+f = quad(f,0,2)  
+
+f = 
+
+     Inline function:
+     f(x) = x.*exp(-x.^3 + 5)
+
+Hasil Integral
+
+f =
+
+   66.9816
+
+>> % SOAL 11.7
+f = inline('1./(x.^2-4*x-10)')
+disp('Hasil Integral')
+f = quad(f,0,5) 
+
+f = 
+
+     Inline function:
+     f(x) = 1./(x.^2-4*x-10)
+
+Hasil Integral
+
+f =
+
+   -0.4544
+
+>> % SOAL 11.8
+f = inline('(2*x)+(3*y)+ 10')
+disp('Hasil Integral Lipat 2')
+f = dblquad(f,1,5,0,5) 
+
+f = 
+
+     Inline function:
+     f(x,y) = (2*x)+(3*y)+ 10
+
+Hasil Integral Lipat 2
+
+f =
+
+  470.0000
+
+>> % SOAL 11.9
+f = inline('(25*x.^2)+(15*y)')
+disp('Hasil Integral Lipat 2')
+f = dblquad(f,1,2,0,3) 
+
+f = 
+
+     Inline function:
+     f(x,y) = (25*x.^2)+(15*y)
+
+Hasil Integral Lipat 2
+
+f =
+
+  242.5000
+
+% SOAL 11.10
+f = inline('exp(2*x+y)')
+disp('Hasil Integral Lipat 2')
+f = dblquad(f,0,2,0,3) 
+
+f = 
+
+     Inline function:
+     f(x,y) = exp(2*x+y)
+
+Hasil Integral Lipat 2
+
+f =
+
+  511.4747
+
+>> % SOAL 11.11
+f = inline('x*sin(y)')
+disp('Hasil Integral Lipat 2')
+f = dblquad(f,0,7,0,10) 
+
+f = 
+
+     Inline function:
+     f(x,y) = x*sin(y)
+
+Hasil Integral Lipat 2
+
+f =
+
+   45.0573
+
+>> % SOAL 11.12
+f = inline('4*x + 3*y + 2*z')
+disp('Hasil Integral Lipat 2')
+f = triplequad(f,-2,5,0,3,0,2) 
+
+f = 
+
+     Inline function:
+     f(x,y,z) = 4*x + 3*y + 2*z
+
+Hasil Integral Lipat 2
+
+f =
+
+   525
